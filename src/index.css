@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', 'sans-serif';
+  
+  --color-science-indigo: #4F46E5;
+  --color-science-teal: #14B8A6;
+  --color-science-amber: #F59E0B;
+  --color-science-dark: #0F172A;
+  --color-science-light: #F8FAFC;
+}
+
+@layer components {
+  .glass-panel {
+    /* v4 equivalent for background opacity might differ slightly but this standard syntax should work if utilities exist */
+    @apply bg-white/70 backdrop-blur-lg border border-white/20 shadow-xl;
+  }
+  .btn-primary {
+    @apply px-4 py-2 bg-science-indigo text-white rounded-lg hover:bg-indigo-700 transition-colors shadow-lg shadow-science-indigo/30;
+  }
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 font-sans antialiased;
+}
